@@ -36,6 +36,7 @@ This repository features impressive collections of resources to learn Web 3.0..
 
 - [What is web3?](https://ethereum.org/en/web3/)
 - [Web3coda](https://web3coda.com/) - Web3coda provides bite-sized, hands-on Web3 and Blockchain exercises with online environment (with pre installed/configured tools) and simple to follow manuals.
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - 89 machine-paid Base USDC (x402 v2.18) Web3, Solidity, EVM/Solana, and DevSecOps security audit APIs + 173 remote MCP tools with zero API keys.
 
 ## Blockchain
 
