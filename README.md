@@ -34,6 +34,8 @@ This repository features impressive collections of resources to learn Web 3.0..
 
 ## Web3
 
+- [OLEG x402 Web3 & Smart-Contract Audit APIs](https://x402.fored.id) - 250+ pay-per-call Base USDC HTTP 402 (x402) APIs and MCP server (`https://x402.fored.id/mcp`) for EVM/Solana wallet & token audits, proxy inspection, Solidity gas/reentrancy checks, and DeFi pool liquidity/TVL.
+
 - [What is web3?](https://ethereum.org/en/web3/)
 - [Web3coda](https://web3coda.com/) - Web3coda provides bite-sized, hands-on Web3 and Blockchain exercises with online environment (with pre installed/configured tools) and simple to follow manuals.
 
