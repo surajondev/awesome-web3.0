@@ -111,6 +111,11 @@ This repository features impressive collections of resources to learn Web 3.0..
 - ### Web3.js
     - 📄[Official Documentation](https://web3js.readthedocs.io/en/v1.7.0/)
     - 📄[Intro to Web3.js · Ethereum Blockchain Developer Crash Course](https://www.dappuniversity.com/articles/web3-js-intro)
+
+- ### Holosol SuperRPC (x402 Multi-Chain RPC & FTL Composer)
+    - 📄[Agent & Developer Guide (llms.txt)](https://holosol.xyz/llms.txt)
+    - 📄[Solana & 13-EVM Zero-Key SuperRPC (GitHub)](https://github.com/staccDOTsol/holosol-iaas)
+    - 📄[FTL Solana DeFi Composer & Multi-Framework Adapters](https://github.com/staccDOTsol/holosol-adapters)
   
 
 ## Local blockchain development environment
